@@ -1,0 +1,93 @@
+# ===========================
+# Dependencies
+# ===========================
+node_modules/
+
+# ===========================
+# Next.js
+# ===========================
+.next/
+out/
+dist/
+.dist/
+.vercel/
+
+# ===========================
+# Build
+# ===========================
+build/
+coverage/
+*.tsbuildinfo
+
+# ===========================
+# Environment
+# ===========================
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# Keep example env
+!.env.example
+
+# ===========================
+# Logs
+# ===========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ===========================
+# Testing
+# ===========================
+coverage/
+.nyc_output/
+
+# ===========================
+# IDE
+# ===========================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+.idea/
+
+# ===========================
+# OS
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Temporary
+# ===========================
+tmp/
+temp/
+.cache/
+
+# ===========================
+# Package managers
+# ===========================
+.pnpm-store/
+.yarn/
+.yarn-cache/
+
+# ===========================
+# Misc
+# ===========================
+*.pid
+*.seed
+*.tgz
+
+# ===========================
+# Generated API docs
+# ===========================
+swagger-output.json
+
+# ===========================
+# Local uploads
+# ===========================
+uploads/
